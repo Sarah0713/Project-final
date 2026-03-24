@@ -1,0 +1,26 @@
+{
+  "name": "project-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarah0713/Project-final.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sarah0713/Project-final/issues"
+  },
+  "homepage": "https://github.com/Sarah0713/Project-final#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "http": "^0.0.1-security",
+    "mysql2": "^3.20.0",
+    "nodemon": "^3.1.14"
+  }
+}
